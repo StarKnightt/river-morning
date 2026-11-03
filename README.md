@@ -302,3 +302,5 @@ clothes, the CMU motion capture, the Quaternius animations, the sound recordings
 libraries the game ships with. [CREDITS.md](CREDITS.md) lists each one with its author, source and licence; it also
 ships with the game and is linked from the pause menu. Three lines in it must ship with the game: the CC BY 4.0
 credits for the angler's boots and two splash sounds, and CMU's motion capture acknowledgement.
+
+☕ like it? [buy me a coffee](https://buymeacoffee.com/prasenx) or [sponsor on github](https://github.com/sponsors/StarKnightt)
